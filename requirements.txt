@@ -1,0 +1,6 @@
+pandas
+pydantic
+python-dotenv
+pytest
+langchain
+langgraph
